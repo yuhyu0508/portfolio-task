@@ -82,7 +82,7 @@ function App() {
   return (
     <>
       <header className="header">
-        <a className="brand" href="#top" aria-label="포트폴리오 처음으로">HYUK<span>.</span></a>
+        <a className="brand" href="#top" aria-label="포트폴리오 처음으로"><span>개인이력카드</span></a>
         <nav aria-label="주요 메뉴">
           <a href="#about">ABOUT</a>
           <a href="#skills">SKILLS</a>
