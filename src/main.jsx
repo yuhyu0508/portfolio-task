@@ -88,7 +88,7 @@ function App() {
           <div className="about-body">
             <div className="about-symbol" aria-hidden="true">✳</div>
             <div className="about-copy">
-              <p className="large-copy">다양한 환경에서의 경험을 바탕으로<br />웹을 만들어가는 <strong>유혁</strong>입니다.</p>
+              <p className="large-copy">다양한 환경에서의 경험을 바탕으로<br />웹을 만들어갑니다.</p>
               <p>웹 퍼블리싱을 중심으로 프론트엔드 개발까지, 프로젝트에 필요한 화면을 구현해 왔습니다. 공공 프로젝트부터 글로벌 사이트, 이커머스와 이벤트 페이지까지 다양한 도메인의 경험을 쌓았습니다.</p>
               <a className="text-link" href="#experience">경력 살펴보기 <Arrow diagonal /></a>
             </div>
