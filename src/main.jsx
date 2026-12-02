@@ -82,7 +82,7 @@ function App() {
   return (
     <>
       <header className="header">
-        <a className="brand" href="#top" aria-label="유혁 포트폴리오 처음으로">HYUK<span>.</span></a>
+        <a className="brand" href="#top" aria-label="포트폴리오 처음으로">HYUK<span>.</span></a>
         <nav aria-label="주요 메뉴">
           <a href="#about">ABOUT</a>
           <a href="#skills">SKILLS</a>
@@ -97,7 +97,7 @@ function App() {
           <div className="hero-inner wrap">
             <div className="hero-top"><span><i /> AVAILABLE FOR PROJECTS</span><span>PORTFOLIO / 2026</span></div>
             <div className="hero-content">
-              <p className="hero-intro">안녕하세요, 웹 퍼블리셔 & 프론트엔드 개발자 유혁입니다.</p>
+              <p className="hero-intro">웹 퍼블리셔 & 프론트엔드 Developer</p>
               <h1>Building<br /><em>better</em> web<br />experiences<span>.</span></h1>
               <div className="hero-bottom">
                 <p>화면을 구현하는 일부터 사용자와 만나는 순간까지.<br />다양한 프로젝트에서 쌓아온 경험을 소개합니다.</p>
