@@ -1,6 +1,6 @@
 import React, { useState } from 'react';
 import { createRoot } from 'react-dom/client';
-import './style.css';
+import './style.scss';
 
 const skills = [
   { number: '01', title: 'HTML / CSS', level: 'ADVANCED', description: '웹 표준을 바탕으로 구조와 스타일을 구현합니다. AI를 사용하기 전 하드코딩부터 시작하였습니다', tags: ['HTML', 'CSS', '웹 퍼블리싱'] },
