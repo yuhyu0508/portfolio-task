@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useEffect, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import './style.scss';
 
@@ -52,6 +52,32 @@ function SectionHeading({ number, eyebrow, title, description }) {
 function App() {
   const [filter, setFilter] = useState('전체');
   const visibleProjects = filter === '전체' ? projects : projects.filter((project) => project.category === filter || (filter === '프론트엔드' && project.frontend));
+
+  useEffect(() => {
+    if (!('IntersectionObserver' in window)) return;
+
+    const sections = document.querySelectorAll('main > section:not(.hero)');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (entry.isIntersecting) {
+          entry.target.classList.remove('is-pending');
+          observer.unobserve(entry.target);
+        }
+      });
+    });
+
+    sections.forEach((section) => {
+      if (section.getBoundingClientRect().top >= window.innerHeight) {
+        section.classList.add('scroll-reveal', 'is-pending');
+        observer.observe(section);
+      }
+    });
+
+    return () => {
+      observer.disconnect();
+      sections.forEach((section) => section.classList.remove('scroll-reveal', 'is-pending'));
+    };
+  }, []);
 
   return (
     <>
